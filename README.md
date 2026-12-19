@@ -16,10 +16,10 @@ NEXUS-70
 
 $ cat about.txt
 location   : Dhaka, Bangladesh
-focus      : Web development, automation          # EDIT
-building   : Describe your current project here   # EDIT
-learning   : What you are studying right now      # EDIT
-open to    : Collaboration, open source, freelance # EDIT
+focus      : Web development, automation          
+building   : Describe your current project here   
+learning   : What you are studying right now      
+open to    : Collaboration, open source, freelance 
 ```
 
 <br/>
@@ -29,18 +29,6 @@ open to    : Collaboration, open source, freelance # EDIT
 <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,git,linux,docker&theme=dark" alt="Technologies" />
 
 <!-- EDIT: keep only what you actually use. Icon names: https://skillicons.dev -->
-
-<br/>
-
-### Selected work
-
-<!-- EDIT: replace with your real repositories -->
-
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| [project-one](https://github.com/NEXUS-70) | One plain sentence on what it does. | Python |
-| [project-two](https://github.com/NEXUS-70) | One plain sentence on what it does. | JavaScript |
-| [project-three](https://github.com/NEXUS-70) | One plain sentence on what it does. | Node.js |
 
 <br/>
 
@@ -59,9 +47,8 @@ open to    : Collaboration, open source, freelance # EDIT
 
 ### Contact
 
-[Email](mailto:YOUR_EMAIL@example.com) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN/) &nbsp;/&nbsp; [X](https://x.com/YOUR_HANDLE) &nbsp;/&nbsp; [Portfolio](https://YOUR_SITE.com)
+[Email](mailto:zykelith@proton.me) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/rayeed-ashrafee-87621b433/) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/zykelith/) &nbsp;/&nbsp; [Portfolio](https://rayeed-ashrafee.vercel.app/)
 
-<!-- EDIT: replace the YOUR_ values and remove any link you do not use -->
 
 <br/>
 
